@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simule seus investimentos em Ações e FIIs com dados reais da B3. Planeje sua liberdade financeira com a InvestInfo.">
+    <title>InvestInfo | Simulador de Investimentos Inteligente</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Invest<span class="highlight">Info</span></a>
+            
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#vantagens" class="nav-link">Vantagens</a></li>
+                    <li><a href="#simulador" class="nav-link">Simulador</a></li>
+                    <li><a href="#contato" class="nav-link btn-primary-nav">Contato</a></li>
+                </ul>
+                <div class="nav-close" id="nav-close">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+            </nav>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-container">
+                <div class="hero-content fade-in">
+                    <h1>Invista com dados, não com sorte.</h1>
+                    <p>A ferramenta profissional para simular juros compostos, dividendos e o futuro do seu patrimônio com dados reais da B3.</p>
+                    <div class="hero-buttons">
+                        <a href="#simulador" class="btn btn-primary">Simular Agora</a>
+                        <a href="#sobre" class="btn btn-secondary">Saiba Mais</a>
+                    </div>
+                </div>
+                <div class="hero-image fade-in">
+                    <img src="imagens/hero-chart.png" alt="Gráfico financeiro ascendente em 3D" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="sobre">
+            <div class="container about-container">
+                <div class="about-img fade-in">
+                    <img src="imagens/about-analyst.jpg" alt="Analista financeiro observando dados" loading="lazy">
+                </div>
+                <div class="about-data fade-in">
+                    <h2>Sobre a InvestInfo</h2>
+                    <p>Nascemos da necessidade de transparência. Enquanto outros simuladores usam dados estáticos, a InvestInfo conecta você diretamente à realidade do mercado.</p>
+                    <p>Nossa missão é democratizar o acesso a ferramentas de análise financeira de nível institucional, permitindo que pequenos investidores tomem grandes decisões.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="features section" id="vantagens">
+            <div class="container">
+                <h2 class="section-title">Por que usar nossa plataforma?</h2>
+                <div class="features-grid">
+                    <div class="feature-card fade-in">
+                        <i class="fa-regular fa-clock feature-icon"></i>
+                        <h3>Dados em Tempo Real</h3>
+                        <p>Conexão direta com APIs da B3 para cotações atualizadas.</p>
+                    </div>
+                    <div class="feature-card fade-in">
+                        <i class="fa-solid fa-chart-line feature-icon"></i>
+                        <h3>Projeção de Dividendos</h3>
+                        <p>Cálculos precisos baseados no histórico de Yield dos ativos.</p>
+                    </div>
+                    <div class="feature-card fade-in">
+                        <i class="fa-solid fa-shield-halved feature-icon"></i>
+                        <h3>Privacidade Total</h3>
+                        <p>Seus dados de simulação não são armazenados. Simule com segurança.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services section" id="simulador">
+            <div class="container">
+                <h2 class="section-title">Simulador Inteligente</h2>
+                <p class="section-subtitle">Escolha o ativo e projete seu futuro</p>
+                
+                <div class="simulator-ui fade-in">
+                    <div class="simulator-form">
+                        <div class="input-group">
+                            <label for="ativo">Código do Ativo (Ex: PETR4)</label>
+                            <div class="input-wrapper">
+                                <input type="text" id="ativo" placeholder="Busque o ativo...">
+                                <button class="btn-search"><i class="fa-solid fa-search"></i></button>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="aporte">Aporte Mensal (R$)</label>
+                                <input type="number" id="aporte" placeholder="500,00">
+                            </div>
+                            <div class="input-group">
+                                <label for="tempo">Tempo (Anos)</label>
+                                <input type="number" id="tempo" placeholder="10">
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-primary btn-full">Calcular Resultado</button>
+                    </div>
+                    
+                    <div class="simulator-result-placeholder">
+                        <i class="fa-solid fa-chart-pie"></i>
+                        <p>Os resultados da sua simulação aparecerão aqui.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta section">
+            <div class="container cta-container fade-in">
+                <h2>Comece a construir seu patrimônio hoje</h2>
+                <p>Não deixe seu dinheiro parado. Simule, planeje e execute.</p>
+                <a href="#simulador" class="btn btn-light">Simular Gratuitamente</a>
+            </div>
+        </section>
+
+        <section class="contact section" id="contato">
+            <div class="container">
+                <h2 class="section-title">Fale Conosco</h2>
+                <div class="contact-container">
+                    <form class="contact-form fade-in">
+                        <div class="input-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3 class="footer-title">InvestInfo</h3>
+                <p class="footer-desc">Plataforma líder em simulação de investimentos baseada em dados reais da B3, ajudando brasileiros a alcançar a liberdade financeira.</p>
+                <p class="footer-info"><strong>CNPJ:</strong> 00.000.000/0001-00</p>
+                <p class="footer-disclaimer">*Rentabilidade passada não garante rentabilidade futura.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-title">Contato</h3>
+                <ul class="footer-links">
+                    <li><i class="fa-solid fa-phone"></i> (11) 99999-9999</li>
+                    <li><i class="fa-solid fa-envelope"></i> contato@investinfo.com.br</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Av. Paulista, 1000 - SP</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-title">Atendimento</h3>
+                <ul class="footer-links">
+                    <li>Segunda a Sexta: 9h às 18h</li>
+                    <li>Sábado: 9h às 13h</li>
+                    <li>Domingo: Fechado</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>&copy; 2025 InvestInfo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
